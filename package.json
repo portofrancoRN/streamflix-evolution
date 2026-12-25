@@ -1,0 +1,1 @@
+{"name":"streamflix-evolution","private":true,"version":"0.1.0","workspaces":["packages/*","apps/*","tools/*"],"scripts":{"extract:providers":"node tools/extract-providers/index.mjs","test:core":"node --test packages/core/**/*.test.mjs"}}
